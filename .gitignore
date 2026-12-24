@@ -1,0 +1,12 @@
+# Allowlist: ignore everything by default.
+# The repo is public and the research is unpublished, so notes stay local.
+# To track something later, add a "!" rule below (for a folder: "!src/" then "!src/**").
+*
+
+# Tracked files
+!.gitignore
+!README.md
+
+# Secrets: never commit, even if an allow rule above matches
+.env
+.env.*
