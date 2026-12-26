@@ -7,6 +7,38 @@
 !.gitignore
 !README.md
 
+# Matthew branch. Explicit source, dependency and public reference files only.
+!/README_CUE_REVERSAL.md
+!/README_GRADIENT_RANKING.md
+!/analyze.py
+!/assignment.py
+!/assignment_summary.py
+!/audit.py
+!/bootstrap_macos.py
+!/channel_plot.py
+!/channels.py
+!/check_artifacts.py
+!/check_channels.py
+!/fetch_model.py
+!/figures.py
+!/followup.py
+!/paired.py
+!/pilot.py
+!/prefix_check.py
+!/qwen4b.csv
+!/qwen_reanalysis.js
+!/reference.sha256
+!/reflection_checks.py
+!/reproduce.sh
+!/requirements.txt
+!/shuffle.py
+!/shuffle_summary.py
+!/steered_finetune.py
+!/test_pilot.py
+!/trajectory.py
+!/validate.py
+!/verify_release.py
+
 # Secrets: never commit, even if an allow rule above matches
 .env
 .env.*
