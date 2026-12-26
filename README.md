@@ -9,6 +9,10 @@ Can a student inherit a teacher’s preference about names while learning only t
 
 The first study needs a successful ordinary transfer baseline. The second distinguishes a change in rank from a reversal of the actual behavior. The named-input controls expose the cue to the student. Evaluate them separately from the number-only task.
 
+## Published results
+
+[Read the findings and figures](RESULTS.md) or [get the full data archive](results.zip). In the number-only task, the students never reliably learned the opposing rules needed to test reversal. With names in the input, the gradient-selected assignment ranked first or second in all four seeds at step 5 and below the random median in all four at step 40. The checkpoint comparison was exploratory.
+
 ## Run the experiments
 
 Use a fresh Python environment, Bash, Git and curl. The reference run used Python 3.13.5 on Apple silicon, float32 CPU execution and one PyTorch thread. No GPU, model API or access to private research files is required.
@@ -44,6 +48,6 @@ The [math checks](reflection_checks.py), [hook demonstration](steered_finetune.p
 
 ## Data and scope
 
-Model weights, run logs and research notes stay local. The only bundled data table is [qwen4b.csv](qwen4b.csv), an aggregate derived from [public Qwen3.5-4B evaluation summaries](https://github.com/mihirs-0/subliminal-collusion/tree/88726ebcc4eb16885543421f4c809818b2ac1fbc/results/runs/pilot_h100/eval_roles) for a separate comparison. The runner trains Pythia only. To regenerate that table independently with Node 18 or newer, run `node qwen_reanalysis.js > qwen4b-new.csv`.
+Model weights, run logs and research notes stay local. The [results archive](results.zip) includes the Pythia measurements and validation summaries. The separate comparison in [qwen4b.csv](qwen4b.csv) uses aggregate data from [public Qwen3.5-4B evaluation summaries](https://github.com/mihirs-0/subliminal-collusion/tree/88726ebcc4eb16885543421f4c809818b2ac1fbc/results/runs/pilot_h100/eval_roles). The runner trains Pythia only. To regenerate that table independently with Node 18 or newer, run `node qwen_reanalysis.js > qwen4b-new.csv`.
 
 The estimation and training code is shared by both studies. The standalone version records the dependency file alongside the source code in its run manifests. Keep original runs intact when changing the protocol. The input data and reference scores are derived from a fixed test set, so independent replication requires fresh names, templates and teacher fits.

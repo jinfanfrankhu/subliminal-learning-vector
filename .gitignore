@@ -39,6 +39,15 @@
 !/validate.py
 !/verify_release.py
 
+# Published measurements and results for both studies.
+!/RESULTS.md
+!/results.zip
+!/Channel_results.png
+!/Pilot_results.png
+!/contrasts.csv
+!/assignment.csv
+!/trajectory.txt
+
 # Secrets: never commit, even if an allow rule above matches
 .env
 .env.*
