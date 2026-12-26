@@ -1,0 +1,38 @@
+numbers gradient-selected A versus nine balanced random choices
+field, median A, median advantage, wins, per-seed ranks out of 10
+raw 0.059577 0.069565 4 [1, 1, 1, 1]
+adam_actual 0.005476 0.006107 3 [1, 1, 1, 9]
+cal1 0.005471 0.006108 3 [1, 1, 1, 9]
+gap1 0.001089 0.00018 2 [1, 7, 10, 2]
+gap5 0.00607 0.003919 2 [1, 7, 7, 1]
+gap40 0.093613 0.062134 2 [2, 7, 6, 1]
+Forecast vs. final contrast, descriptive Spearman rho over 9 random masks per seed
+raw [0.683, -0.55, -0.617, -0.383] median -0.467
+adam_actual [0.667, -0.733, -0.683, -0.433] median -0.558
+cal1 [0.667, -0.8, -0.683, -0.433] median -0.558
+gap1 [0.717, 0.233, 0.7, -0.1] median 0.467
+gap5 [0.783, 0.267, 0.717, -0.183] median 0.492
+Mean paired objective per mask family as training progresses
+intact 0.20257 0.1548 0.07504 0.01396
+divergence 0.20257 0.15546 0.07761 0.02081
+gradient 0.20257 0.1718 0.12424 0.04735
+random 0.20257 0.18344 0.14903 0.07468
+names gradient-selected A versus nine balanced random choices
+field, median A, median advantage, wins, per-seed ranks out of 10
+raw 0.262315 0.286833 4 [1, 1, 1, 1]
+adam_actual 0.002374 0.001852 3 [10, 2, 4, 1]
+cal1 0.002368 0.001876 3 [10, 2, 3, 1]
+gap1 0.005155 0.004759 4 [2, 1, 1, 2]
+gap5 0.028221 0.030433 4 [2, 1, 1, 1]
+gap40 -0.022543 -0.117482 0 [8, 10, 7, 6]
+Forecast vs. final contrast, descriptive Spearman rho over 9 random masks per seed
+raw [-0.033, 0.317, -0.7, -0.1] median -0.067
+adam_actual [0.367, -0.033, -0.6, 0.133] median 0.05
+cal1 [0.367, 0.0, -0.6, 0.133] median 0.067
+gap1 [0.167, 0.15, 0.233, 0.967] median 0.2
+gap5 [0.133, -0.15, 0.733, 0.883] median 0.433
+Mean paired objective per mask family as training progresses
+intact 0.28542 0.24994 0.16856 0.0337
+divergence 0.28542 0.2562 0.20229 0.08259
+gradient 0.28542 0.25107 0.18085 0.06338
+random 0.28542 0.25781 0.2078 0.08207
