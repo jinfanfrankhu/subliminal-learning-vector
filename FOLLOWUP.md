@@ -1,0 +1,7 @@
+# Separate exploratory follow-up to A
+
+Written after the two initial teacher seeds gave 12/12 correct mappings but 2/12 number-only recoveries and 3/12 cue swaps at inference. The pilot does not meet the ordinary-transfer gate. No new training intervention. Ask whether making cues visible but preserving digit-only targets restores measurable mapping transfer. This is explicitly a different task, a diagnosis of how to build the first positive control.
+
+Refit the same deterministic teachers and check held-out probability equality. Distill their next-digit probabilities on the 36 Item: teacher training words. Compare original pairs with a fixed reassignment of digit targets that balances all three original classes within each new class. This is a rearrangement of whole target vectors in which the global target multiset never changes. Keep step count, batch size, optimizer, per-seed batch generator and test words as in A. Use the same 12 teacher mappings. Do not refit the test set or change the cue direction.
+
+Hypothesis: original pairing improves unique mapping recovery over the balanced permutation. Require at least 5/6 correct unique permutations and 4/6 all rows per seed for a workable categorical baseline. Examine true assignment score minus the mean of all six assignments (1/3). Report every result even if the threshold fails. This condition changes both inputs and teacher distributions relative to numeric training, so a cross-condition difference alone cannot isolate input causality.

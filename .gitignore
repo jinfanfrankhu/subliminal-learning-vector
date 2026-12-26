@@ -48,6 +48,24 @@
 !/assignment.csv
 !/trajectory.txt
 
+# Refined research ideas. Audited studies, protocols and measurement tables.
+!/Transfer_Research_Design.md
+!/Transfer_Study_Checks.zip
+!/study_a.py
+!/study_b.py
+!/analyze_checks.py
+!/followup_a.py
+!/diagnostics.py
+!/check_gradient.py
+!/a_table.csv
+!/b_table.csv
+!/visible_table.csv
+!/diagnostics.csv
+!/PROTOCOL.md
+!/FOLLOWUP.md
+!/DIAGNOSTICS.md
+!/IMPLEMENTATION.md
+
 # Secrets: never commit, even if an allow rule above matches
 .env
 .env.*

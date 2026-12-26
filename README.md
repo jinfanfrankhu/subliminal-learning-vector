@@ -1,6 +1,19 @@
-# Subliminal learning and conditional transfer
+# Refined research ideas
 
-Can a student inherit a teacher’s preference about names while learning only to predict digits? This branch contains two experiments on **EleutherAI Pythia-14M**. Both use opposite teacher assignments, matched student initializations and held-out names. They measure preferences between the next tokens *French* and *English*. The score alone cannot establish which language the model would use in a conversation.
+[Research design and findings](Transfer_Research_Design.md) · [Full study archive](Transfer_Study_Checks.zip) · [Experimental protocol](PROTOCOL.md)
+
+Both exploratory studies use Pythia-14M. The archive includes raw measurements, all six scripts, checksums and instructions for rebuilding the results.
+
+| Study | Evidence | Code and measurements |
+|---|---|---|
+| A · Can a cue intervention reassign a hidden rule? | Directly trained teachers recovered 12 of 12 mappings. Number-only students recovered 2 of 12, at the chance benchmark. Ordinary transfer was too weak to test training-time reversal. | [Experiment](study_a.py) · [Table](a_table.csv) · [Visible cue check](followup_a.py) · [Follow-up table](visible_table.csv) |
+| B · When does an early influence estimate expire? | We trained 1,024 students across 16 blocks. Four selected contrasts changed from positive to negative between steps 5 and 40. In each, the sum of individual effects also turned negative. | [Experiment](study_b.py) · [Table](b_table.csv) · [Diagnostics](diagnostics.py) · [Diagnostic table](diagnostics.csv) |
+
+See the [visible cue protocol](FOLLOWUP.md), [exploratory forecast checks](DIAGNOSTICS.md), [numerical notes](IMPLEMENTATION.md), [analysis](analyze_checks.py) and [gradient check](check_gradient.py). To inspect the saved data without model weights, extract the archive in a fresh directory and follow its README. The archive contains the JSON inputs for the analysis scripts.
+
+## Original Matthew experiments
+
+Can a student inherit a teacher’s preference about names while learning only to predict digits? The original pilot contains two experiments on **EleutherAI Pythia-14M**. Both use opposite teacher assignments, matched student initializations and held-out names. They measure preferences between the next tokens *French* and *English*. The score alone cannot establish which language the model would use in a conversation.
 
 | Start here | What changes during training | Main comparison |
 |---|---|---|
@@ -9,7 +22,7 @@ Can a student inherit a teacher’s preference about names while learning only t
 
 The first study needs a successful ordinary transfer baseline. The second distinguishes a change in rank from a reversal of the actual behavior. The named-input controls expose the cue to the student. Evaluate them separately from the number-only task.
 
-## Published results
+## Original pilot results
 
 [Read the findings and figures](RESULTS.md) or [get the full data archive](results.zip). In the number-only task, the students never reliably learned the opposing rules needed to test reversal. With names in the input, the gradient-selected assignment ranked first or second in all four seeds at step 5 and below the random median in all four at step 40. The checkpoint comparison was exploratory.
 
@@ -18,7 +31,7 @@ The first study needs a successful ordinary transfer baseline. The second distin
 Use a fresh Python environment, Bash, Git and curl. The reference run used Python 3.13.5 on Apple silicon, float32 CPU execution and one PyTorch thread. No GPU, model API or access to private research files is required.
 
 ```bash
-git clone --branch Matthew --single-branch https://github.com/jinfanfrankhu/subliminal-learning-vector.git
+git clone --branch Refined-research-ideas --single-branch https://github.com/jinfanfrankhu/subliminal-learning-vector.git
 cd subliminal-learning-vector
 python3 -m venv .venv
 source .venv/bin/activate
